@@ -92,15 +92,17 @@ Original code and reconstructions are identified. Each case has explicit scope a
 
 Document management and approval flows in .NET, separating API, application, domain and infrastructure. Development implementation identified; production readiness is not claimed. No validated public sample yet.
 
-### Independent open-source contribution · dumbtv
+## 02 · Independent open-source contribution
+
+### dumbtv
 
 My launcher recovery policy class: bounded to two retries, window-aware cancellation and 16/16 local Java checks. Not a wholly self-authored project; MIT license and attribution retained. No device test. [Code, tests and provenance](https://github.com/Jigdis/muestras-de-codigo/tree/6d122f06952bda954c299d64faca7b946d5910df/contribuciones/dumbtv).
 
-## 02 · AI-assisted engineering
+## 03 · AI-assisted engineering
 
 Specify → implement → review → verify. In personal projects I constrain permissions, define acceptance criteria, separate implementation from review, and run checks before accepting an increment. I use GitHub Copilot, ChatGPT, Codex, Claude, OpenCode and Pi/Gentle AI according to context.
 
-## 03 · Professional experience
+## 04 · Professional experience
 
 | Organization and period | Professional contribution |
 | --- | --- |
@@ -113,9 +115,21 @@ Employment history is strictly curricular: no code, repositories or confidential
 
 **Education** · Computer Systems Engineering, Instituto Tecnológico Superior de Guanajuato (2014–2018). Software testing fundamentals based on ISTQB (2025).
 
-## 04 · Technologies
+## 05 · Technologies
 
-<img src="https://cdn.simpleicons.org/dotnet/512BD4" width="19" height="19" alt="" /> C# / .NET · <img src="https://cdn.simpleicons.org/nodedotjs/339933" width="19" height="19" alt="" /> Node.js · <img src="https://cdn.simpleicons.org/typescript/3178C6" width="19" height="19" alt="" /> TypeScript · <img src="https://cdn.simpleicons.org/angular/DD0031" width="19" height="19" alt="" /> Angular · <img src="https://cdn.simpleicons.org/react/149ECA" width="19" height="19" alt="" /> React Native · <img src="https://cdn.simpleicons.org/expo/000020" width="19" height="19" alt="" /> Expo · <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="19" height="19" alt="" /> PostgreSQL · SQL Server · Entity Framework Core · <img src="https://cdn.simpleicons.org/python/3776AB" width="19" height="19" alt="" /> Python · <img src="https://cdn.simpleicons.org/blender/F5792A" width="19" height="19" alt="" /> Blender · <img src="https://cdn.simpleicons.org/githubactions/2088FF" width="19" height="19" alt="" /> GitHub Actions · <img src="https://cdn.simpleicons.org/docker/2496ED" width="19" height="19" alt="" /> Docker · AWS
+### Backend and data
+
+<img src="assets/tech/dotnet.svg" width="24" height="24" alt="C# / .NET" /> C# / .NET · <img src="assets/tech/nodedotjs.svg" width="24" height="24" alt="Node.js" /> Node.js · <img src="assets/tech/java.svg" width="24" height="24" alt="Java" /> Java · <img src="assets/tech/python.svg" width="24" height="24" alt="Python" /> Python · <img src="assets/tech/postgresql.svg" width="24" height="24" alt="PostgreSQL" /> PostgreSQL · <img src="assets/tech/microsoftsqlserver.svg" width="24" height="24" alt="SQL Server" /> SQL Server · <img src="assets/tech/entityframeworkcore.svg" width="24" height="24" alt="Entity Framework Core" /> Entity Framework Core
+
+### Web and mobile
+
+<img src="assets/tech/typescript.svg" width="24" height="24" alt="TypeScript" /> TypeScript · <img src="assets/tech/angular.svg" width="24" height="24" alt="Angular" /> Angular · <img src="assets/tech/react.svg" width="24" height="24" alt="React Native" /> React Native · <img src="assets/tech/expo.svg" width="24" height="24" alt="Expo" /> Expo
+
+### Infrastructure and tooling
+
+<img src="assets/tech/githubactions.svg" width="24" height="24" alt="GitHub Actions" /> GitHub Actions · <img src="assets/tech/docker.svg" width="24" height="24" alt="Docker" /> Docker · <img src="assets/tech/amazonwebservices.svg" width="24" height="24" alt="AWS" /> AWS · <img src="assets/tech/blender.svg" width="24" height="24" alt="Blender" /> Blender
+
+[Icon sources and licenses](assets/tech/README.md)
 
 [Connect on LinkedIn](https://www.linkedin.com/in/jidis/)
 

@@ -92,15 +92,17 @@ Código original y reconstrucciones identificados. Cada caso tiene alcance expl�
 
 Gestión documental y flujos de aprobación en .NET; separación de API, aplicación, dominio e infraestructura. Implementación localizada en desarrollo; no se afirma preparación productiva. Sin muestra pública validada.
 
-### Contribución independiente a código abierto · dumbtv
+## 02 · Contribución independiente a código abierto
+
+### dumbtv
 
 Clase propia de recuperación acotada del launcher: dos reintentos máximos, cancelación según ventana y 16/16 comprobaciones Java locales. No es un proyecto de autoría íntegra; licencia MIT y atribución conservadas. Sin prueba en dispositivo. [Código, pruebas y procedencia](https://github.com/Jigdis/muestras-de-codigo/tree/6d122f06952bda954c299d64faca7b946d5910df/contribuciones/dumbtv).
 
-## 02 · Desarrollo asistido por IA
+## 03 · Desarrollo asistido por IA
 
 Especificar → implementar → revisar → verificar. En proyectos propios delimito permisos, defino criterios de aceptación, separo implementación y revisión, y ejecuto comprobaciones antes de dar un incremento por aprobado. Utilizo GitHub Copilot, ChatGPT, Codex, Claude, OpenCode y Pi/Gentle AI según el contexto.
 
-## 03 · Trayectoria profesional
+## 04 · Trayectoria profesional
 
 | Organización y periodo | Aportación profesional |
 | --- | --- |
@@ -113,9 +115,21 @@ La experiencia laboral es exclusivamente curricular: sin código, repositorios n
 
 **Formación** · Ingeniería en Sistemas Computacionales, Instituto Tecnológico Superior de Guanajuato (2014–2018). Fundamentos de pruebas de software basados en ISTQB (2025).
 
-## 04 · Tecnologías
+## 05 · Tecnologías
 
-<img src="https://cdn.simpleicons.org/dotnet/512BD4" width="19" height="19" alt="" /> C# / .NET · <img src="https://cdn.simpleicons.org/nodedotjs/339933" width="19" height="19" alt="" /> Node.js · <img src="https://cdn.simpleicons.org/typescript/3178C6" width="19" height="19" alt="" /> TypeScript · <img src="https://cdn.simpleicons.org/angular/DD0031" width="19" height="19" alt="" /> Angular · <img src="https://cdn.simpleicons.org/react/149ECA" width="19" height="19" alt="" /> React Native · <img src="https://cdn.simpleicons.org/expo/000020" width="19" height="19" alt="" /> Expo · <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="19" height="19" alt="" /> PostgreSQL · SQL Server · Entity Framework Core · <img src="https://cdn.simpleicons.org/python/3776AB" width="19" height="19" alt="" /> Python · <img src="https://cdn.simpleicons.org/blender/F5792A" width="19" height="19" alt="" /> Blender · <img src="https://cdn.simpleicons.org/githubactions/2088FF" width="19" height="19" alt="" /> GitHub Actions · <img src="https://cdn.simpleicons.org/docker/2496ED" width="19" height="19" alt="" /> Docker · AWS
+### Backend y datos
+
+<img src="assets/tech/dotnet.svg" width="24" height="24" alt="C# / .NET" /> C# / .NET · <img src="assets/tech/nodedotjs.svg" width="24" height="24" alt="Node.js" /> Node.js · <img src="assets/tech/java.svg" width="24" height="24" alt="Java" /> Java · <img src="assets/tech/python.svg" width="24" height="24" alt="Python" /> Python · <img src="assets/tech/postgresql.svg" width="24" height="24" alt="PostgreSQL" /> PostgreSQL · <img src="assets/tech/microsoftsqlserver.svg" width="24" height="24" alt="SQL Server" /> SQL Server · <img src="assets/tech/entityframeworkcore.svg" width="24" height="24" alt="Entity Framework Core" /> Entity Framework Core
+
+### Web y móvil
+
+<img src="assets/tech/typescript.svg" width="24" height="24" alt="TypeScript" /> TypeScript · <img src="assets/tech/angular.svg" width="24" height="24" alt="Angular" /> Angular · <img src="assets/tech/react.svg" width="24" height="24" alt="React Native" /> React Native · <img src="assets/tech/expo.svg" width="24" height="24" alt="Expo" /> Expo
+
+### Infraestructura y herramientas
+
+<img src="assets/tech/githubactions.svg" width="24" height="24" alt="GitHub Actions" /> GitHub Actions · <img src="assets/tech/docker.svg" width="24" height="24" alt="Docker" /> Docker · <img src="assets/tech/amazonwebservices.svg" width="24" height="24" alt="AWS" /> AWS · <img src="assets/tech/blender.svg" width="24" height="24" alt="Blender" /> Blender
+
+[Procedencia y licencias de iconos](assets/tech/README.md)
 
 [Conecta conmigo en LinkedIn](https://www.linkedin.com/in/jidis/)
 
