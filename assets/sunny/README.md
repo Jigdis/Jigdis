@@ -1,0 +1,3 @@
+# JIDIS. · Visual identity
+
+Static GitHub-readable SVG assets adapted from the user-approved Sunny portfolio design (dark #0b0e17, panel #111724, mint #a5f8cd, lilac #cbadff, cyan #a3d9fb). The original conceptual architecture diagram is retained. Every section, personal case, career entry, education item, method step and technology group is rendered as a local graphic; the text and evidence links remain in Markdown for navigation and accessibility. Technology logos are the licensed assets already versioned under ../tech. No employer artifacts, internal metrics, secrets, external resources or executable scripts. The two HTML portfolios use the same palette and content.
