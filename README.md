@@ -78,7 +78,7 @@ Código original y reconstrucciones identificados. Cada caso tiene alcance expl�
 **Decisión:** Organizar la solución por capas y separar validación de archivos de la interacción con el portal.  
 **Evidencia:** Código y pruebas sintéticas públicos; el handler de recuperación contiene una simulación. No se asegura recuperación real ni se publica dato personal.
 
-[Validación de archivos](https://github.com/Jigdis/nomina-downloader-pei-gto/blob/1b54a4726616eac9d32982363fe90104e708c420/src/NominaDownloaderPEIGTO.Infrastructure/Services/FileValidationService.cs) · [Pruebas](https://github.com/Jigdis/nomina-downloader-pei-gto/blob/1b54a4726616eac9d32982363fe90104e708c420/tests/NominaDownloaderPEIGTO.Tests/Infrastructure/Services/FileValidationServiceTests.cs)
+[Recorrido de cinco módulos .NET](https://github.com/Jigdis/muestras-de-codigo/tree/6d122f06952bda954c299d64faca7b946d5910df/09-nomina) · [Validación de archivos](https://github.com/Jigdis/nomina-downloader-pei-gto/blob/1b54a4726616eac9d32982363fe90104e708c420/src/NominaDownloaderPEIGTO.Infrastructure/Services/FileValidationService.cs) · [Pruebas](https://github.com/Jigdis/nomina-downloader-pei-gto/blob/1b54a4726616eac9d32982363fe90104e708c420/tests/NominaDownloaderPEIGTO.Tests/Infrastructure/Services/FileValidationServiceTests.cs)
 
 ### 09 · Herramientas personales — Validar documentación y solicitudes antes de procesarlas
 
@@ -91,6 +91,10 @@ Código original y reconstrucciones identificados. Cada caso tiene alcance expl�
 ### DocuFlow · prototipo personal
 
 Gestión documental y flujos de aprobación en .NET; separación de API, aplicación, dominio e infraestructura. Implementación localizada en desarrollo; no se afirma preparación productiva. Sin muestra pública validada.
+
+### Contribución independiente a código abierto · dumbtv
+
+Clase propia de recuperación acotada del launcher: dos reintentos máximos, cancelación según ventana y 16/16 comprobaciones Java locales. No es un proyecto de autoría íntegra; licencia MIT y atribución conservadas. Sin prueba en dispositivo. [Código, pruebas y procedencia](https://github.com/Jigdis/muestras-de-codigo/tree/6d122f06952bda954c299d64faca7b946d5910df/contribuciones/dumbtv).
 
 ## 02 · Desarrollo asistido por IA
 

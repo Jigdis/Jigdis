@@ -78,7 +78,7 @@ Original code and reconstructions are identified. Each case has explicit scope a
 **Decision:** Organize the solution into layers and separate file validation from portal interaction.  
 **Evidence:** Public code and synthetic tests; the recovery handler contains a simulation. No claim of real recovery and no personal data disclosed.
 
-[File validation](https://github.com/Jigdis/nomina-downloader-pei-gto/blob/1b54a4726616eac9d32982363fe90104e708c420/src/NominaDownloaderPEIGTO.Infrastructure/Services/FileValidationService.cs) · [Tests](https://github.com/Jigdis/nomina-downloader-pei-gto/blob/1b54a4726616eac9d32982363fe90104e708c420/tests/NominaDownloaderPEIGTO.Tests/Infrastructure/Services/FileValidationServiceTests.cs)
+[Five .NET modules walkthrough](https://github.com/Jigdis/muestras-de-codigo/tree/6d122f06952bda954c299d64faca7b946d5910df/09-nomina) · [File validation](https://github.com/Jigdis/nomina-downloader-pei-gto/blob/1b54a4726616eac9d32982363fe90104e708c420/src/NominaDownloaderPEIGTO.Infrastructure/Services/FileValidationService.cs) · [Tests](https://github.com/Jigdis/nomina-downloader-pei-gto/blob/1b54a4726616eac9d32982363fe90104e708c420/tests/NominaDownloaderPEIGTO.Tests/Infrastructure/Services/FileValidationServiceTests.cs)
 
 ### 09 · Personal tooling — Validate documentation and structured requests before processing
 
@@ -91,6 +91,10 @@ Original code and reconstructions are identified. Each case has explicit scope a
 ### DocuFlow · personal prototype
 
 Document management and approval flows in .NET, separating API, application, domain and infrastructure. Development implementation identified; production readiness is not claimed. No validated public sample yet.
+
+### Independent open-source contribution · dumbtv
+
+My launcher recovery policy class: bounded to two retries, window-aware cancellation and 16/16 local Java checks. Not a wholly self-authored project; MIT license and attribution retained. No device test. [Code, tests and provenance](https://github.com/Jigdis/muestras-de-codigo/tree/6d122f06952bda954c299d64faca7b946d5910df/contribuciones/dumbtv).
 
 ## 02 · AI-assisted engineering
 
