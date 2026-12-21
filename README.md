@@ -1,67 +1,83 @@
 <p align="center">
-  <img src="assets/mint/hero.svg" alt="JIDIS Studio — Ismael Díaz. Automatización con IA, integraciones y backend en México." width="100%">
+  <a href="https://jidis-studio.pages.dev/">
+    <img src="assets/mint/hero.svg" alt="JIDIS Studio — Ismael Díaz: automatización con IA, integraciones y backend .NET probados en producción en México" width="100%">
+  </a>
 </p>
 
-# Ismael Díaz — Automatización con IA, integraciones y backend .NET en México
+<p align="center">
+  <a href="https://jidis-studio.pages.dev/"><strong>Sitio y servicios</strong></a> ·
+  <a href="https://jidis-studio.pages.dev/#precios"><strong>Precios</strong></a> ·
+  <a href="https://jidis-studio.pages.dev/#contacto"><strong>Diagnosticar mi proceso</strong></a> ·
+  <a href="casos-es.md">Casos detallados</a> ·
+  <a href="README.en.md">English</a>
+</p>
 
-Soy **Ismael Díaz**, desarrollador **Full Stack senior** y fundador de **[JIDIS Studio](https://jidis-studio.pages.dev/)**. Diseño sistemas internos, integraciones documentales y automatizaciones con IA para empresas e instituciones mexicanas donde un documento, una aprobación o un dato personal no pueden quedar “en el aire”.
+# Ismael Díaz — Automatización con IA e integraciones .NET en México
 
-**La IA clasifica, extrae y propone; las reglas de negocio y una persona aprueban lo crítico.** Cada estado tiene responsable, cada excepción tiene ruta y cada acción deja evidencia.
+Soy **Ismael Díaz**, desarrollador **Full Stack senior** en Guanajuato, México, y fundador de **JIDIS Studio**. Construyo el backend y las integraciones de procesos documentales, financieros e institucionales donde cada dato debe validarse, aprobarse y quedar como evidencia.
 
-[Contratar diagnóstico](https://jidis-studio.pages.dev/#contacto) · [Ver servicios y precios](https://jidis-studio.pages.dev/#precios) · [LinkedIn](https://www.linkedin.com/in/jidis/) · [Casos técnicos](casos-es.md)
+No soy un principiante y no vendo demos: mis sistemas operan en producción en procesos electorales, seguros, identidad, pagos y educación estatal.
 
-## Servicios de automatización e integración
+<img src="assets/mint/metricas.svg" alt="Métricas: 68 consejos electorales, 4.8 millones de electores, 583 mil registros OFAC validados y 53 planteles CECyTE" width="100%">
 
-| Servicio | Qué resuelve | Evidencia |
-|---|---|---|
-| **Agentes IA y automatización con control humano** | OCR, clasificación documental, extracción de datos, agentes conectados por APIs/MCP y flujos que preparan decisiones sin ejecutar lo crítico a ciegas. | OCR/biometría en KYC, validación OFAC y automatización documental con excepciones y evidencia. |
-| **Integraciones documentales resilientes** | Documentos que se validan, aprueban y quedan como evidencia. APIs, SFTP, Excel, colas y reintentos sin duplicar. | ArtBroker con colas SQL y NOM-151 en flujo; onboarding de identidad y contratos. |
-| **Arquitectura de sistemas internos trazables** | Permisos, expedientes y aprobaciones con estados explícitos, responsables, historial y evidencia. | Permisos IEEG con backend y base de datos completos; Gestión Documental CQRS/PostgreSQL. |
-| **Privacidad, acceso temporal y modernización .NET** | Datos personales protegidos por estándar, documentos privados con URLs firmadas de vigencia corta y sistemas .NET actualizados sin detener operación. | Estándar PII en ArtBroker; URLs firmadas en documentos GOSC/AWS S3; migraciones .NET 6→9, 7→10 y 8→10. |
+## Servicios de automatización e integración para empresas en México
 
-## Sistemas en producción
+<img src="assets/mint/servicios.svg" alt="Servicios JIDIS Studio: agentes IA con control humano, integraciones documentales, backend trazable, privacidad PII, URLs firmadas y modernización .NET" width="100%">
 
-### IEEG — sistemas electorales e institucionales
-- **Cómputos Electorales:** resultados de actas para gubernatura, diputaciones y ayuntamientos; 68 consejos, 90 cómputos, 8,174 casillas y 2,721,630 votantes.
-- **SICE, GOSC e Inmuebles/SIOE:** integración de consejos, participación de sociedad civil e inmuebles de consejos en la temporalidad del proceso electoral.
-- **Sistema de Permisos Institucional:** backend y modelo de base de datos completos, estado en tiempo real y trazabilidad.
-- **Gestión Documental y Padrón de Proveedores:** expedientes, aprobaciones, firma y consecuencia legal externa.
+- **Agentes IA y automatización con control humano:** OCR, clasificación y extracción documental, agentes conectados por APIs/MCP. La IA clasifica, extrae y propone; las reglas de negocio y una persona aprueban lo crítico.
+- **Integraciones documentales resilientes:** APIs, SFTP, Excel, colas persistentes y reintentos sin duplicar, con NOM-151 en el flujo documental.
+- **Backend trazable y auditable:** permisos, expedientes y aprobaciones con estados explícitos, responsables, historial y evidencia.
+- **Privacidad y modernización .NET:** estándar propio de protección de datos personales (PII), documentos privados entregados con URLs firmadas de vigencia corta y migraciones .NET sin detener la operación.
 
-### Buzzword — seguros, identidad y documentos
-- **Digital Onboarding:** identidad, buró de crédito, contratos y expedientes para terminales de pago.
-- **ArtBroker:** motor asíncrono, colas SQL persistentes, integraciones con aseguradoras, emisión/cancelación de pólizas y NOM-151 en flujo documental.
-- **Estándares propios:** protección PII y URLs firmadas temporales para documentos privados.
-- **KYC:** OCR, biometría facial, consentimiento por voz y contingencia de proveedores.
+## Casos reales en producción: IEEG, Buzzword y CECyTE
 
-### CECyTE Guanajuato — educación
-- Expedientes, folios y constancias para **53 planteles**.
-- Servicio Social, Prácticas Profesionales y Planes y Programas con reglas curriculares.
+<img src="assets/mint/casos.svg" alt="Casos en producción: IEEG proceso electoral completo, Buzzword seguros identidad y pagos, CECyTE educación para 53 planteles" width="100%">
 
-## Precios de entrada
+### IEEG — Instituto Electoral del Estado de Guanajuato
 
-| Diagnóstico | Piloto recomendado | Operación |
-|---:|---:|---:|
-| **$5,000 MXN + IVA** | **desde $12,000 MXN + IVA** | **desde $7,500 MXN/mes** |
-| Mapa de proceso, riesgos y alcance de piloto. Acreditable al piloto. | Un flujo real documental, de integración o automatización IA controlada, con criterio de aceptación. | Monitoreo, ajustes, reportes y nuevas fases. |
+- **Cómputos Electorales:** captura y suma oficial de resultados de actas para gubernatura, diputaciones y ayuntamientos en **68 consejos** (22 distritales + 46 municipales), **90 cómputos**, **8,174 casillas** y **4.8 millones de electores**.
+- **SICE, GOSC e Inmuebles/SIOE:** sistemas del proceso electoral en su temporalidad — integración de consejos, participación de la sociedad civil y sedes donde se instalan los consejos.
+- **Sistema de Permisos Institucional:** construí el backend completo y modelé toda la base de datos; estado en tiempo real para empleados, jefaturas y área responsable, con trazabilidad total.
+- **Gestión Documental y Padrón de Proveedores:** expedientes, correspondencia y registro con consecuencia legal externa en contratación pública.
 
-## Stack
+### Buzzword — seguros, identidad y pagos
 
-**Backend:** C#/.NET, ASP.NET Core, Node.js, TypeScript, REST APIs  
-**Datos:** PostgreSQL, SQL Server, Entity Framework Core  
-**Frontend/móvil:** Angular, React, Vue, React Native/Expo  
-**Nube y entrega:** AWS S3/SES/Lambda, Azure, Docker, GitHub Actions, CircleCI  
-**IA y documentos:** OCR, agentes IA, MCP, PDF, firma electrónica, NOM-151, KYC
+- **ArtBroker:** motor asíncrono con colas SQL persistentes e integraciones con aseguradoras para emisión y cancelación de pólizas, con NOM-151 en el flujo documental.
+- **Digital Onboarding:** identidad, buró de crédito, contratos y expedientes con máquina de estados; desarrollador backend principal.
+- **KYC:** OCR, biometría facial y consentimiento por voz, con contingencia entre proveedores.
+- **MacroArt:** validación OFAC optimizada de **2.00 s a 0.49 s** sobre **583 mil registros**, más validaciones de pago STP.
+- **Estándares propios en producción:** protección de datos personales (PII) y URLs firmadas para documentos privados.
 
-## Código y casos públicos
+### CECyTE Guanajuato — educación a escala estatal
 
-- [Muestras de código](https://github.com/Jigdis/muestras-de-codigo) — módulos, extractos originales, reconstrucciones con datos sintéticos y pruebas.
-- [Casos completos](casos-es.md) — problema, decisión y evidencia.
-- [JIDIS Studio](https://jidis-studio.pages.dev/) — servicios, simulaciones, precios y formulario de contacto.
+- Servicio Social, Prácticas Profesionales y **Planes y Programas desde cero** con reglas curriculares.
+- Expedientes, folios y constancias para **53 planteles**, más app móvil Xamarin/SQLite.
 
-## Contacto
+## Cómo trabajo: diagnóstico, piloto recomendado y operación
 
-¿Tienes un proceso documental, una integración o una automatización que hoy depende de Excel, correo o revisiones manuales?
+<img src="assets/mint/precios.svg" alt="Precios JIDIS Studio: diagnóstico 5,000 pesos, piloto recomendado desde 12,000 pesos, operación desde 7,500 pesos al mes" width="100%">
 
-**[Solicita un diagnóstico en JIDIS Studio](https://jidis-studio.pages.dev/#contacto)**
+| Ruta | Inversión | Qué obtienes |
+|---|---:|---|
+| **1 · Diagnóstico** | **$5,000 MXN + IVA** | Mapa del proceso y riesgos, alcance de piloto con criterio de aceptación. Acreditable al piloto. |
+| **2 · Piloto — recomendado** | **desde $12,000 MXN + IVA** | Un flujo real —documental, integración o automatización con IA controlada— con alcance cerrado, evidencia y 50% de anticipo. |
+| **3 · Operación** | **desde $7,500 MXN / mes** | Monitoreo, ajustes, reportes y nuevas fases con prioridades claras por mes. |
 
-Guanajuato, México · Trabajo remoto para México
+Pagas por evidencia operativa, no por promesas ni por horas sin criterio de aceptación.
+
+## Stack tecnológico
+
+<img src="assets/mint/stack.svg" alt="Stack: C#, .NET, ASP.NET Core, Node.js, TypeScript, Angular, React, Vue, PostgreSQL, SQL Server, AWS, Azure, Docker, OCR, MCP, NOM-151" width="100%">
+
+**Backend:** C# · .NET · ASP.NET Core · EF Core · Node.js · TypeScript
+**Frontend:** Angular · React · Vue
+**Datos e infraestructura:** PostgreSQL · SQL Server · AWS S3/SES/Lambda · Azure · Entra ID · Docker · GitHub Actions
+**Especialidad:** OCR · KYC · biometría · NOM-151 · firma electrónica · URLs firmadas · PII por diseño · APIs/MCP · pruebas automatizadas
+
+## Contratar automatización con IA o integraciones en México
+
+<a href="https://jidis-studio.pages.dev/#contacto">
+  <img src="assets/mint/cta.svg" alt="Contactar a JIDIS Studio para diagnosticar un proceso documental, una integración o una automatización con IA" width="100%">
+</a>
+
+Trabajo remoto para empresas e instituciones en **México** desde Guanajuato. Si tu operación pierde expedientes, pagos o evidencia entre sistemas, correos y hojas de Excel, empieza por el diagnóstico: **[jidis-studio.pages.dev](https://jidis-studio.pages.dev/)**
