@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="JIDIS Studio — Ismael Díaz. Automatización con IA, integraciones y backend en México.">
+<rect width="1200" height="360" rx="28" fill="#0B100E"/>
+<rect x="64" y="64" width="112" height="112" rx="26" fill="#2EE59D"/>
+<text x="88" y="148" font-family="Inter,Arial,sans-serif" font-size="76" font-weight="800" fill="#FFFFFF">J</text>
+<text x="132" y="148" font-family="Inter,Arial,sans-serif" font-size="76" font-weight="800" fill="#111613">i</text>
+<text x="212" y="104" font-family="Inter,Arial,sans-serif" font-size="54" font-weight="800" fill="#FFFFFF">JIDIS Studio</text>
+<text x="214" y="148" font-family="Inter,Arial,sans-serif" font-size="28" font-weight="700" fill="#2EE59D">Ismael Díaz · Full Stack senior</text>
+<text x="64" y="238" font-family="Inter,Arial,sans-serif" font-size="38" font-weight="800" fill="#FFFFFF">Automatización con IA, integraciones y backend</text>
+<text x="64" y="286" font-family="Inter,Arial,sans-serif" font-size="25" fill="#C9D4CE">Procesos documentales, financieros e institucionales con evidencia en México.</text>
+<text x="64" y="326" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700" fill="#2EE59D">.NET · Node.js · PostgreSQL · OCR · APIs · MCP</text>
+</svg>
