@@ -1,13 +1,13 @@
 <p align="center">
-  <a href="https://jidis-studio.pages.dev/">
+  <a href="https://jidisstudio.com/">
     <img src="assets/mint/hero.svg" alt="JIDIS Studio — Ismael Díaz: automatización con IA, integraciones y backend .NET probados en producción en México" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://jidis-studio.pages.dev/"><strong>Sitio y servicios</strong></a> ·
-  <a href="https://jidis-studio.pages.dev/#precios"><strong>Precios</strong></a> ·
-  <a href="https://jidis-studio.pages.dev/#contacto"><strong>Diagnosticar mi proceso</strong></a> ·
+  <a href="https://jidisstudio.com/"><strong>Sitio y servicios</strong></a> ·
+  <a href="https://jidisstudio.com/#precios"><strong>Precios</strong></a> ·
+  <a href="https://jidisstudio.com/#contacto"><strong>Diagnosticar mi proceso</strong></a> ·
   <a href="casos-es.md">Casos detallados</a> ·
   <a href="README.en.md">English</a>
 </p>
@@ -76,8 +76,8 @@ Pagas por evidencia operativa, no por promesas ni por horas sin criterio de acep
 
 ## Contratar automatización con IA o integraciones en México
 
-<a href="https://jidis-studio.pages.dev/#contacto">
+<a href="https://jidisstudio.com/#contacto">
   <img src="assets/mint/cta.svg" alt="Contactar a JIDIS Studio para diagnosticar un proceso documental, una integración o una automatización con IA" width="100%">
 </a>
 
-Trabajo remoto para empresas e instituciones en **México** desde Guanajuato. Si tu operación pierde expedientes, pagos o evidencia entre sistemas, correos y hojas de Excel, empieza por el diagnóstico: **[jidis-studio.pages.dev](https://jidis-studio.pages.dev/)**
+Trabajo remoto para empresas e instituciones en **México** desde Guanajuato. Si tu operación pierde expedientes, pagos o evidencia entre sistemas, correos y hojas de Excel, empieza por el diagnóstico: **[jidis-studio.pages.dev](https://jidisstudio.com/)**
