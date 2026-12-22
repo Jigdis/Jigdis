@@ -2,7 +2,7 @@
 <tr><td align="left" width="100%">
 <img src="assets/sunny/en/hero.svg" alt="JIDIS. — Ismael Díaz · .NET / Full Stack · 7+ years, 9 personal technical cases" width="100%">
 <br>
-<a href="https://jidis-studio.pages.dev/"><strong>JIDIS Studio</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/jidis/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp; <a href="README.md"><strong>Versión en español</strong></a> &nbsp;·&nbsp; <a href="cases-en.md"><strong>Read full cases</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Jigdis/muestras-de-codigo"><strong>Public code</strong></a>
+<a href="https://jidisstudio.com/"><strong>JIDIS Studio</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/jidis/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp; <a href="README.md"><strong>Versión en español</strong></a> &nbsp;·&nbsp; <a href="cases-en.md"><strong>Read full cases</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Jigdis/muestras-de-codigo"><strong>Public code</strong></a>
 </td></tr>
 </table>
 
